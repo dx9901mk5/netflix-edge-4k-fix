@@ -34,6 +34,21 @@ Windows 的 Microsoft Edge 播 Netflix 只剩 540p，而你的方案與設備原
 
 2160p 是 Netflix 送來的影片解析度，實際顯示仍受螢幕限制：2K 螢幕會把 4K 影片縮小顯示，不會變成 4K 螢幕。
 
+## 哪些影片會受影響
+
+以下是實際使用的觀察，不是 Netflix 公布的規則：
+
+- 一般影集通常不受影響，使用軟體 DRM 時仍可播 1080p。
+- 版權限制較嚴的電影（例如院線片）會被強制降到 540p。
+
+所以影集正常、只有電影變成 540p 時，更值得檢查頁面縮放。
+
+## 超寬螢幕（21:9）
+
+要去除黑邊、填滿 21:9 螢幕，請不要用瀏覽器的頁面縮放。Netflix 頁面維持 100%，改用擴充功能 [UltraWideo](https://chromewebstore.google.com/detail/ultrawideo-%E2%80%93-remove-black/bfbnagnphiehemkdgmmficmjfddgfhpl) 放大影片畫面，實際使用可以正常播放，畫質沒有因此降到 540p。
+
+UltraWideo 是第三方擴充功能，與本專案無關。
+
 ## 修復檔會做什麼
 
 1. 詢問是否開始，輸入 `Y` 才繼續。
@@ -90,6 +105,21 @@ A second monitor, the HEVC extension and damaged DRM data were also suspected an
 | Second, 1080p, on Intel integrated graphics | 540p | **1080p** |
 
 2160p is the resolution of the stream Netflix sends. A 2K display scales that stream down; it does not become a 4K display.
+
+### Which titles are affected
+
+These are observations from actual use, not published Netflix rules:
+
+- Regular series are usually not affected. They can still play at 1080p with software DRM.
+- Films with stricter copyright protection, such as theatrical releases, are forced down to 540p.
+
+So if series look fine and only films drop to 540p, page zoom is worth checking.
+
+### Ultrawide displays (21:9)
+
+To remove black bars and fill a 21:9 screen, do not use the browser's page zoom. Keep the Netflix page at 100% and enlarge the video with the [UltraWideo](https://chromewebstore.google.com/detail/ultrawideo-%E2%80%93-remove-black/bfbnagnphiehemkdgmmficmjfddgfhpl) extension instead. In actual use this plays normally and did not cause a drop to 540p.
+
+UltraWideo is a third-party extension and is not affiliated with this project.
 
 ### What the script does
 
