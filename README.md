@@ -68,7 +68,7 @@ UltraWideo 是第三方擴充功能，與本專案無關。
 - 如果你把 Edge 的「全域預設縮放」設成小於 100%，請到 Edge 設定的「外觀」自行改回，修復檔不會動它。
 - 只支援 Edge 與 Edge Beta。
 
-本專案與 Netflix、Microsoft 無關。
+本專案採用 [MIT 授權](LICENSE)，與 Netflix、Microsoft 無關。
 
 ---
 
@@ -140,4 +140,4 @@ To undo it, fully close Edge and replace `%LOCALAPPDATA%\Microsoft\Edge\User Dat
 - If Edge's global default zoom is below 100%, change it yourself under Appearance in Edge settings. The script leaves it alone.
 - Edge and Edge Beta only.
 
-Not affiliated with Netflix or Microsoft.
+Released under the [MIT License](LICENSE). Not affiliated with Netflix or Microsoft.
